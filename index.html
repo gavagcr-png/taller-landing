@@ -380,6 +380,9 @@
   <p class="hero-desc">
     La plataforma definitiva para gestionar manuales técnicos, procedimientos de taller y fichas de reparación. Todo en un lugar, accesible desde cualquier dispositivo.
   </p>
+  <div style="margin-bottom:1rem; position:relative;">
+    <a href="#" class="btn-primary btn-app" target="_blank" rel="noopener">&#128241; Solicitar app Android</a>
+  </div>
   <div class="hero-actions">
     <a href="#descarga" class="btn-primary" onclick="trackDownload()">
       ⬇ Descargar gratis
@@ -482,6 +485,9 @@
       IMPORTANTE: Reemplazá el href con el link real a tu instalador.
       Puede ser un link de Google Drive, Dropbox, o tu propio servidor.
     -->
+    <div style="margin-bottom:1rem;">
+      <a href="#" class="btn-primary btn-app" target="_blank" rel="noopener">&#128241; Solicitar app Android</a>
+    </div>
     <a
      
       href="https://drive.google.com/drive/folders/1Ip46h65RpoDyHae3fSe1GTu1RDLA6IX-?usp=drive_link"
@@ -521,5 +527,14 @@
 <script data-goatcounter="https://taller-landing.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 
+<script>
+  // Pone tu WhatsApp: codigo de pais + numero, sin + ni espacios (ej: 5491112345678)
+  var WHATSAPP = '5491164020843';
+  document.querySelectorAll('.btn-app').forEach(function (b) {
+    b.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Hola, quiero solicitar la app Android de manuales de taller.');
+  });
+</script>
+
 </body>
 </html>
+
